@@ -17,8 +17,9 @@ import  { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 function App() {
   return (
     
-   < Router>
+   < Router basename="/mainportfolio">
    <Navbar/>
+   
       <Routes>
         
         <Route path="/" element={<Home />} />         

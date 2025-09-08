@@ -65,6 +65,8 @@ import x4 from '../Images/phto3.jpeg'
 import x5 from '../Images/ptho3.webp'
 import { Link } from 'react-router-dom'
 
+
+
 export default function Project() {
   const [activeSection, setActiveSection] = useState("Project");
 const [activeButton, setActiveButton] = useState("");
@@ -130,5 +132,7 @@ const [activeButton, setActiveButton] = useState("");
         </div>
       </div>
     </div>
+ 
   )
+     
 }
