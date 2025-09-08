@@ -1,0 +1,39 @@
+
+
+.color{
+    background-color: rgb(9, 9, 97);
+     }
+     .nav-item:hover{
+        border: underline 2px solid white;
+     }
+
+     
+    
+       .navbar-toggler-icon{
+       background-color:aqua;
+       border-radius: 5px;
+       border: 2px solid aqua;
+      }
+     
+         nav li{
+            color: white;
+            list-style: none;
+            margin-left: 20px;
+             /* text-align: center; */
+         }
+         @media only screen and (max-width:400px){
+          .section1{
+            grid-template-columns: 1fr;
+        
+          }
+          nav li{
+            margin-top: 15px;
+          }
+          
+         }
+        
+
+  *{
+      margin: 0px;
+  }
+  

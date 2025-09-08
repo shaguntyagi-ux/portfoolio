@@ -1,0 +1,112 @@
+.container-19{
+    background-color: rgb(3, 3, 61);
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container-19 h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+  /* display: block; */
+
+}
+.container-19 h2{
+  color: white;
+  /* border: 2px solid white ; */
+  text-decoration: underline;
+  margin-left: 40px;
+
+}
+form input {
+  width: 550px;
+  margin-left: 40px;
+    background-color: rgb(3, 3, 61);
+    border: 2px solid white;
+     color: white;
+}
+form textarea {
+  width: 550px;
+  height: 200px;
+  margin-left: 40px;
+  margin-top: 50px;
+    background-color: rgb(3, 3, 61);
+    border: 2px solid white;
+     color: white;
+}
+.but{
+  width: 200px;
+  height: 30px;
+  margin-left: 20px;
+}
+.but button{
+  width: 200px;
+  height: 30px;
+  margin-left: 20px;
+   background-color: rgb(3, 3, 61);
+    border: 2px solid white;
+    color: white;
+    margin-top: 40px;
+}
+@media (max-width:400px){
+  .container-1{
+    background-color: rgb(3, 3, 61);
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container-1 h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+  /* display: block; */
+
+}
+.container-1 h2{
+  color: white;
+  /* border: 2px solid white ; */
+  text-decoration: underline;
+  margin-left: 0px;
+
+}
+form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+form input {
+  width: 350px;
+  margin-left: 0px;
+    background-color: rgb(3, 3, 61);
+    border: 2px solid white;
+     color: white;
+     margin-top: 20px;
+}
+form textarea {
+  width: 350px;
+  height: 100px;
+  margin-left: 0px;
+  margin-top: 50px;
+    background-color: rgb(3, 3, 61);
+    border: 2px solid white;
+     color: white;
+}
+.but{
+  width: 200px;
+  height: 30px;
+  margin-left: 0px;
+}
+.but button{
+  width: 200px;
+  height: 30px;
+  margin-left: 20px;
+   background-color: rgb(3, 3, 61);
+    border: 2px solid white;
+    color: white;
+    margin-top: 40px;
+}
+}

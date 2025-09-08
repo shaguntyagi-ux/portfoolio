@@ -1,0 +1,80 @@
+ .fotdivch1{
+            display: flex;
+        }
+        footer{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            
+            color: white;
+            background-color: rgb(3, 3, 47);
+            padding: 80px;
+        }
+        footer h4{
+            font-size: 30px;
+        }
+        footer p{
+            color: gray;
+        }
+        .fotdiv2{
+            margin-left: 50px;
+        }
+        .fotdiv2 input{
+            width: 400px ;
+            margin-top: 5px;
+        }
+           .phone{
+            width: 20px;
+            height: 20px;
+        }
+          .in1{
+            height: 50px;
+            background-color: rgba(3, 3, 77, 0.973);
+            border: none;
+            font-size: 22px;
+        }
+        .in2{
+            background-color: aqua;
+            border: none;
+        }
+       @media (max-width:400px){
+             footer{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            
+            color: white;
+            background-color: rgb(3, 3, 47);
+            padding: 20px;
+        }
+        footer h4{
+            font-size: 20px;
+        }
+        footer p{
+            color: gray;
+            font-size: 10px;
+        }
+        .fotdiv2{
+            margin-left: 10px;
+        }
+        .fotdiv2 input{
+            width: 150px ;
+            margin-top: 5px;
+            font-size: 10px;
+        }
+        .in1{
+            height: 40px;
+            background-color: rgba(3, 3, 77, 0.973);
+            border: none;
+        }
+        .in2{
+            background-color: aqua;
+            border: none;
+        }
+        footer img{
+            width: 20px;
+            height: 20px;
+        }
+        .insta{
+            width: 25px;
+            height: 25px;
+        }
+        }
