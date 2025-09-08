@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/portfoolio/static/css/main.febe3553.css",
+    "main.js": "/portfoolio/static/js/main.70f3638f.js",
+    "static/js/453.b06fd736.chunk.js": "/portfoolio/static/js/453.b06fd736.chunk.js",
+    "static/media/phto 1.jpg": "/portfoolio/static/media/phto 1.cc6e1f89018035066ed4.jpg",
+    "static/media/gifstar.webp": "/portfoolio/static/media/gifstar.444fe5a73d1e1be8f38e.webp",
+    "static/media/shaugnprofilephto.png": "/portfoolio/static/media/shaugnprofilephto.dc815df945389e6317d6.png",
+    "static/media/phone_logo-removebg-preview.png": "/portfoolio/static/media/phone_logo-removebg-preview.a0f79688e261976a9ffc.png",
+    "static/media/gmail_logo-removebg-preview.png": "/portfoolio/static/media/gmail_logo-removebg-preview.5393d737900cbb4d3a57.png",
+    "static/media/img3.jpg": "/portfoolio/static/media/img3.1384b7d1b0b17dc18992.jpg",
+    "static/media/phto 2.jpg": "/portfoolio/static/media/phto 2.0d2584fee1e1b1618f4b.jpg",
+    "static/media/ptho3.webp": "/portfoolio/static/media/ptho3.55631e5d22eeaee80be7.webp",
+    "static/media/instalogo.png": "/portfoolio/static/media/instalogo.300c742e44c7ff87eee2.png",
+    "static/media/phto3.jpeg": "/portfoolio/static/media/phto3.4ee9c8c6050aa7305e44.jpeg",
+    "static/media/linkdinlogo.png": "/portfoolio/static/media/linkdinlogo.7890c567abc14e1d9235.png",
+    "static/media/facebooklogo1.png": "/portfoolio/static/media/facebooklogo1.95e965f49ca16f9e0d55.png",
+    "static/media/logo.svg": "/portfoolio/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/portfoolio/index.html",
+    "main.febe3553.css.map": "/portfoolio/static/css/main.febe3553.css.map",
+    "main.70f3638f.js.map": "/portfoolio/static/js/main.70f3638f.js.map",
+    "453.b06fd736.chunk.js.map": "/portfoolio/static/js/453.b06fd736.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.febe3553.css",
+    "static/js/main.70f3638f.js"
+  ]
+}
