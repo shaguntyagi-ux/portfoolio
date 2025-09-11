@@ -126,7 +126,7 @@ const [activeButton, setActiveButton] = useState("");
             <div className="image-card">
               <img src={x5} alt="" />
                      <p className="p" style={{color:'white'}}>news website</p>
-              <a href="#" className="visit-btn">Visit</a>
+              <a href="https://shaguntyagi-ux.github.io/alls/" className="visit-btn">Visit</a>
             </div>
           )}
         </div>
