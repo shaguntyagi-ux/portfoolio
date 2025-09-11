@@ -76,7 +76,7 @@ const [activeButton, setActiveButton] = useState("");
     { img: x2, link: "https://shaguntyagi-ux.github.io/ecommerce/" , projectname: "Ecommerce Website" },
     { img: x3, link: "https://example.com/project2", projectname: "Portfolio Website" },
     { img: x4, link: "https://example.com/project3", projectname: "Blog Website" },
-    { img: x5, link: "https://shaguntyagi-ux.github.io/alls/", projectname: "NEWS App" }
+    { img: x5, link: "https://shaguntyagi-ux.github.io/alls/", projectname: "news website" }
   ];
 
   return (
@@ -125,7 +125,7 @@ const [activeButton, setActiveButton] = useState("");
           {activeSection === "develop" && (
             <div className="image-card">
               <img src={x5} alt="" />
-                     <p className="p" style={{color:'white'}}>Social media website</p>
+                     <p className="p" style={{color:'white'}}>news website</p>
               <a href="#" className="visit-btn">Visit</a>
             </div>
           )}
